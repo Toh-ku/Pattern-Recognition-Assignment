@@ -1,0 +1,1060 @@
+{
+  "cifar10": {
+    "id_acc": 93.99,
+    "main_results": {
+      "MSP": {
+        "CIFAR-100": {
+          "auroc": 86.75,
+          "fpr95": 65.81,
+          "aupr": 86.88
+        },
+        "SVHN": {
+          "auroc": 92.95,
+          "fpr95": 47.26,
+          "aupr": 93.88
+        },
+        "FashionMNIST": {
+          "auroc": 92.91,
+          "fpr95": 50.02,
+          "aupr": 94.31
+        },
+        "KMNIST": {
+          "auroc": 91.63,
+          "fpr95": 56.22,
+          "aupr": 92.97
+        },
+        "Average": {
+          "auroc": 91.06,
+          "fpr95": 54.83,
+          "aupr": 92.01
+        }
+      },
+      "MaxLogit": {
+        "CIFAR-100": {
+          "auroc": 85.98,
+          "fpr95": 56.67,
+          "aupr": 84.58
+        },
+        "SVHN": {
+          "auroc": 93.82,
+          "fpr95": 29.28,
+          "aupr": 93.43
+        },
+        "FashionMNIST": {
+          "auroc": 95.35,
+          "fpr95": 25.83,
+          "aupr": 95.72
+        },
+        "KMNIST": {
+          "auroc": 92.47,
+          "fpr95": 41.12,
+          "aupr": 92.72
+        },
+        "Average": {
+          "auroc": 91.91,
+          "fpr95": 38.23,
+          "aupr": 91.61
+        }
+      },
+      "Energy": {
+        "CIFAR-100": {
+          "auroc": 86.0,
+          "fpr95": 54.98,
+          "aupr": 84.58
+        },
+        "SVHN": {
+          "auroc": 93.91,
+          "fpr95": 27.45,
+          "aupr": 93.47
+        },
+        "FashionMNIST": {
+          "auroc": 95.56,
+          "fpr95": 23.48,
+          "aupr": 95.85
+        },
+        "KMNIST": {
+          "auroc": 92.55,
+          "fpr95": 38.96,
+          "aupr": 92.77
+        },
+        "Average": {
+          "auroc": 92.01,
+          "fpr95": 36.22,
+          "aupr": 91.67
+        }
+      },
+      "ReAct": {
+        "CIFAR-100": {
+          "auroc": 83.44,
+          "fpr95": 57.13,
+          "aupr": 82.05
+        },
+        "SVHN": {
+          "auroc": 91.99,
+          "fpr95": 33.12,
+          "aupr": 91.74
+        },
+        "FashionMNIST": {
+          "auroc": 94.47,
+          "fpr95": 24.7,
+          "aupr": 94.45
+        },
+        "KMNIST": {
+          "auroc": 88.46,
+          "fpr95": 48.57,
+          "aupr": 88.56
+        },
+        "Average": {
+          "auroc": 89.59,
+          "fpr95": 40.88,
+          "aupr": 89.2
+        }
+      },
+      "ASH-S": {
+        "CIFAR-100": {
+          "auroc": 79.68,
+          "fpr95": 62.5,
+          "aupr": 77.07
+        },
+        "SVHN": {
+          "auroc": 88.69,
+          "fpr95": 45.01,
+          "aupr": 87.57
+        },
+        "FashionMNIST": {
+          "auroc": 92.15,
+          "fpr95": 36.24,
+          "aupr": 91.89
+        },
+        "KMNIST": {
+          "auroc": 85.18,
+          "fpr95": 53.41,
+          "aupr": 83.63
+        },
+        "Average": {
+          "auroc": 86.42,
+          "fpr95": 49.29,
+          "aupr": 85.04
+        }
+      },
+      "KNN": {
+        "CIFAR-100": {
+          "auroc": 88.63,
+          "fpr95": 56.01,
+          "aupr": 89.38
+        },
+        "SVHN": {
+          "auroc": 94.97,
+          "fpr95": 31.22,
+          "aupr": 95.97
+        },
+        "FashionMNIST": {
+          "auroc": 95.41,
+          "fpr95": 28.57,
+          "aupr": 96.2
+        },
+        "KMNIST": {
+          "auroc": 93.52,
+          "fpr95": 42.73,
+          "aupr": 95.04
+        },
+        "Average": {
+          "auroc": 93.13,
+          "fpr95": 39.63,
+          "aupr": 94.15
+        }
+      },
+      "ViM": {
+        "CIFAR-100": {
+          "auroc": 87.57,
+          "fpr95": 58.71,
+          "aupr": 87.96
+        },
+        "SVHN": {
+          "auroc": 96.14,
+          "fpr95": 21.43,
+          "aupr": 96.61
+        },
+        "FashionMNIST": {
+          "auroc": 96.49,
+          "fpr95": 20.4,
+          "aupr": 97.16
+        },
+        "KMNIST": {
+          "auroc": 95.22,
+          "fpr95": 28.76,
+          "aupr": 96.15
+        },
+        "Average": {
+          "auroc": 93.85,
+          "fpr95": 32.32,
+          "aupr": 94.47
+        }
+      },
+      "CAR-PRF (Ours)": {
+        "CIFAR-100": {
+          "auroc": 88.12,
+          "fpr95": 55.74,
+          "aupr": 87.97
+        },
+        "SVHN": {
+          "auroc": 95.27,
+          "fpr95": 27.87,
+          "aupr": 95.86
+        },
+        "FashionMNIST": {
+          "auroc": 95.67,
+          "fpr95": 26.51,
+          "aupr": 96.39
+        },
+        "KMNIST": {
+          "auroc": 93.68,
+          "fpr95": 39.01,
+          "aupr": 94.78
+        },
+        "Average": {
+          "auroc": 93.19,
+          "fpr95": 37.28,
+          "aupr": 93.75
+        }
+      }
+    },
+    "latency_ms": {
+      "MSP": 1.21,
+      "MaxLogit": 0.26,
+      "Energy": 1.7,
+      "ReAct": 13.36,
+      "ASH-S": 82.81,
+      "KNN": 868.56,
+      "ViM": 22.56,
+      "CAR-PRF (Ours)": 50.72
+    },
+    "ablation": {
+      "Energy (Base)": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 86.0,
+            "fpr95": 54.98,
+            "aupr": 84.58
+          },
+          "SVHN": {
+            "auroc": 93.91,
+            "fpr95": 27.45,
+            "aupr": 93.47
+          },
+          "FashionMNIST": {
+            "auroc": 95.56,
+            "fpr95": 23.48,
+            "aupr": 95.85
+          },
+          "KMNIST": {
+            "auroc": 92.55,
+            "fpr95": 38.96,
+            "aupr": 92.77
+          }
+        },
+        "avg_auroc": 92.01,
+        "avg_fpr95": 36.22
+      },
+      "CARE only": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 86.47,
+            "fpr95": 54.74,
+            "aupr": 85.08
+          },
+          "SVHN": {
+            "auroc": 94.05,
+            "fpr95": 27.59,
+            "aupr": 93.56
+          },
+          "FashionMNIST": {
+            "auroc": 95.64,
+            "fpr95": 23.4,
+            "aupr": 95.95
+          },
+          "KMNIST": {
+            "auroc": 92.61,
+            "fpr95": 38.6,
+            "aupr": 92.65
+          }
+        },
+        "avg_auroc": 92.19,
+        "avg_fpr95": 36.08
+      },
+      "Energy + NPCS": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 87.7,
+            "fpr95": 56.99,
+            "aupr": 87.3
+          },
+          "SVHN": {
+            "auroc": 94.56,
+            "fpr95": 31.91,
+            "aupr": 95.12
+          },
+          "FashionMNIST": {
+            "auroc": 95.17,
+            "fpr95": 30.41,
+            "aupr": 95.85
+          },
+          "KMNIST": {
+            "auroc": 92.96,
+            "fpr95": 43.69,
+            "aupr": 93.94
+          }
+        },
+        "avg_auroc": 92.6,
+        "avg_fpr95": 40.75
+      },
+      "Energy + PSOR": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 88.08,
+            "fpr95": 52.95,
+            "aupr": 87.72
+          },
+          "SVHN": {
+            "auroc": 96.14,
+            "fpr95": 20.24,
+            "aupr": 96.25
+          },
+          "FashionMNIST": {
+            "auroc": 96.89,
+            "fpr95": 17.46,
+            "aupr": 97.26
+          },
+          "KMNIST": {
+            "auroc": 94.93,
+            "fpr95": 29.6,
+            "aupr": 95.51
+          }
+        },
+        "avg_auroc": 94.01,
+        "avg_fpr95": 30.06
+      },
+      "CARE + NPCS": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 87.67,
+            "fpr95": 57.35,
+            "aupr": 87.1
+          },
+          "SVHN": {
+            "auroc": 94.57,
+            "fpr95": 31.72,
+            "aupr": 95.02
+          },
+          "FashionMNIST": {
+            "auroc": 95.25,
+            "fpr95": 30.07,
+            "aupr": 95.91
+          },
+          "KMNIST": {
+            "auroc": 92.92,
+            "fpr95": 43.78,
+            "aupr": 93.76
+          }
+        },
+        "avg_auroc": 92.6,
+        "avg_fpr95": 40.73
+      },
+      "CARE + PSOR": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 88.03,
+            "fpr95": 53.12,
+            "aupr": 87.43
+          },
+          "SVHN": {
+            "auroc": 95.89,
+            "fpr95": 21.93,
+            "aupr": 95.97
+          },
+          "FashionMNIST": {
+            "auroc": 96.72,
+            "fpr95": 18.45,
+            "aupr": 97.12
+          },
+          "KMNIST": {
+            "auroc": 94.54,
+            "fpr95": 31.58,
+            "aupr": 95.1
+          }
+        },
+        "avg_auroc": 93.8,
+        "avg_fpr95": 31.27
+      },
+      "Full CAR-PRF": {
+        "per_ood": {
+          "CIFAR-100": {
+            "auroc": 88.12,
+            "fpr95": 55.74,
+            "aupr": 87.97
+          },
+          "SVHN": {
+            "auroc": 95.27,
+            "fpr95": 27.87,
+            "aupr": 95.86
+          },
+          "FashionMNIST": {
+            "auroc": 95.67,
+            "fpr95": 26.51,
+            "aupr": 96.39
+          },
+          "KMNIST": {
+            "auroc": 93.68,
+            "fpr95": 39.01,
+            "aupr": 94.78
+          }
+        },
+        "avg_auroc": 93.19,
+        "avg_fpr95": 37.28
+      }
+    },
+    "sensitivity": {
+      "clip_percentile": {
+        "80": {
+          "auroc": 92.51,
+          "fpr95": 40.46
+        },
+        "85": {
+          "auroc": 92.61,
+          "fpr95": 39.34
+        },
+        "90": {
+          "auroc": 92.97,
+          "fpr95": 37.33
+        },
+        "95": {
+          "auroc": 93.19,
+          "fpr95": 37.28
+        },
+        "98": {
+          "auroc": 93.2,
+          "fpr95": 37.71
+        },
+        "99": {
+          "auroc": 93.21,
+          "fpr95": 37.71
+        }
+      },
+      "subspace_ratio": {
+        "0.1": {
+          "auroc": 93.21,
+          "fpr95": 36.89
+        },
+        "0.2": {
+          "auroc": 93.24,
+          "fpr95": 36.7
+        },
+        "0.3": {
+          "auroc": 93.21,
+          "fpr95": 37.12
+        },
+        "0.4": {
+          "auroc": 93.22,
+          "fpr95": 37.14
+        },
+        "0.5": {
+          "auroc": 93.19,
+          "fpr95": 37.28
+        },
+        "0.6": {
+          "auroc": 93.18,
+          "fpr95": 37.88
+        },
+        "0.7": {
+          "auroc": 93.18,
+          "fpr95": 37.95
+        },
+        "0.8": {
+          "auroc": 93.17,
+          "fpr95": 37.1
+        }
+      },
+      "lambda_proto": {
+        "0.0": {
+          "auroc": 93.8,
+          "fpr95": 31.27
+        },
+        "0.25": {
+          "auroc": 93.45,
+          "fpr95": 35.12
+        },
+        "0.5": {
+          "auroc": 93.19,
+          "fpr95": 37.28
+        },
+        "0.75": {
+          "auroc": 93.0,
+          "fpr95": 39.27
+        },
+        "1.0": {
+          "auroc": 92.87,
+          "fpr95": 40.75
+        },
+        "1.5": {
+          "auroc": 92.69,
+          "fpr95": 42.19
+        }
+      },
+      "lambda_res": {
+        "0.0": {
+          "auroc": 92.6,
+          "fpr95": 40.73
+        },
+        "0.25": {
+          "auroc": 92.95,
+          "fpr95": 38.91
+        },
+        "0.5": {
+          "auroc": 93.19,
+          "fpr95": 37.28
+        },
+        "0.75": {
+          "auroc": 93.32,
+          "fpr95": 36.4
+        },
+        "1.0": {
+          "auroc": 93.4,
+          "fpr95": 36.4
+        },
+        "1.5": {
+          "auroc": 93.41,
+          "fpr95": 37.02
+        }
+      }
+    }
+  },
+  "cifar100": {
+    "id_acc": 75.54,
+    "main_results": {
+      "MSP": {
+        "CIFAR-10": {
+          "auroc": 77.05,
+          "fpr95": 79.91,
+          "aupr": 79.78
+        },
+        "SVHN": {
+          "auroc": 76.45,
+          "fpr95": 75.73,
+          "aupr": 78.55
+        },
+        "FashionMNIST": {
+          "auroc": 84.84,
+          "fpr95": 67.4,
+          "aupr": 87.38
+        },
+        "KMNIST": {
+          "auroc": 79.03,
+          "fpr95": 80.63,
+          "aupr": 82.83
+        },
+        "Average": {
+          "auroc": 79.34,
+          "fpr95": 75.92,
+          "aupr": 82.13
+        }
+      },
+      "MaxLogit": {
+        "CIFAR-10": {
+          "auroc": 78.44,
+          "fpr95": 79.93,
+          "aupr": 80.19
+        },
+        "SVHN": {
+          "auroc": 82.92,
+          "fpr95": 71.99,
+          "aupr": 85.02
+        },
+        "FashionMNIST": {
+          "auroc": 89.38,
+          "fpr95": 60.08,
+          "aupr": 91.35
+        },
+        "KMNIST": {
+          "auroc": 80.84,
+          "fpr95": 81.46,
+          "aupr": 84.52
+        },
+        "Average": {
+          "auroc": 82.9,
+          "fpr95": 73.36,
+          "aupr": 85.27
+        }
+      },
+      "Energy": {
+        "CIFAR-10": {
+          "auroc": 78.33,
+          "fpr95": 80.88,
+          "aupr": 80.13
+        },
+        "SVHN": {
+          "auroc": 83.45,
+          "fpr95": 72.63,
+          "aupr": 85.44
+        },
+        "FashionMNIST": {
+          "auroc": 89.8,
+          "fpr95": 59.27,
+          "aupr": 91.68
+        },
+        "KMNIST": {
+          "auroc": 80.67,
+          "fpr95": 81.98,
+          "aupr": 84.48
+        },
+        "Average": {
+          "auroc": 83.06,
+          "fpr95": 73.69,
+          "aupr": 85.43
+        }
+      },
+      "ReAct": {
+        "CIFAR-10": {
+          "auroc": 72.53,
+          "fpr95": 84.69,
+          "aupr": 74.3
+        },
+        "SVHN": {
+          "auroc": 86.84,
+          "fpr95": 69.8,
+          "aupr": 89.19
+        },
+        "FashionMNIST": {
+          "auroc": 88.56,
+          "fpr95": 59.29,
+          "aupr": 90.07
+        },
+        "KMNIST": {
+          "auroc": 82.46,
+          "fpr95": 79.45,
+          "aupr": 86.15
+        },
+        "Average": {
+          "auroc": 82.6,
+          "fpr95": 73.31,
+          "aupr": 84.93
+        }
+      },
+      "ASH-S": {
+        "CIFAR-10": {
+          "auroc": 78.59,
+          "fpr95": 79.22,
+          "aupr": 80.59
+        },
+        "SVHN": {
+          "auroc": 85.64,
+          "fpr95": 61.01,
+          "aupr": 87.11
+        },
+        "FashionMNIST": {
+          "auroc": 90.39,
+          "fpr95": 51.19,
+          "aupr": 91.71
+        },
+        "KMNIST": {
+          "auroc": 83.43,
+          "fpr95": 74.78,
+          "aupr": 86.3
+        },
+        "Average": {
+          "auroc": 84.51,
+          "fpr95": 66.55,
+          "aupr": 86.43
+        }
+      },
+      "KNN": {
+        "CIFAR-10": {
+          "auroc": 74.51,
+          "fpr95": 83.03,
+          "aupr": 72.61
+        },
+        "SVHN": {
+          "auroc": 83.18,
+          "fpr95": 55.77,
+          "aupr": 82.91
+        },
+        "FashionMNIST": {
+          "auroc": 91.8,
+          "fpr95": 41.46,
+          "aupr": 92.53
+        },
+        "KMNIST": {
+          "auroc": 93.15,
+          "fpr95": 42.7,
+          "aupr": 94.5
+        },
+        "Average": {
+          "auroc": 85.66,
+          "fpr95": 55.74,
+          "aupr": 85.64
+        }
+      },
+      "ViM": {
+        "CIFAR-10": {
+          "auroc": 72.6,
+          "fpr95": 87.79,
+          "aupr": 74.7
+        },
+        "SVHN": {
+          "auroc": 81.82,
+          "fpr95": 75.64,
+          "aupr": 84.1
+        },
+        "FashionMNIST": {
+          "auroc": 87.83,
+          "fpr95": 65.82,
+          "aupr": 90.3
+        },
+        "KMNIST": {
+          "auroc": 88.06,
+          "fpr95": 64.25,
+          "aupr": 90.61
+        },
+        "Average": {
+          "auroc": 82.58,
+          "fpr95": 73.38,
+          "aupr": 84.93
+        }
+      },
+      "CAR-PRF (Ours)": {
+        "CIFAR-10": {
+          "auroc": 75.86,
+          "fpr95": 82.17,
+          "aupr": 76.64
+        },
+        "SVHN": {
+          "auroc": 86.09,
+          "fpr95": 57.74,
+          "aupr": 87.14
+        },
+        "FashionMNIST": {
+          "auroc": 91.49,
+          "fpr95": 46.1,
+          "aupr": 92.49
+        },
+        "KMNIST": {
+          "auroc": 89.58,
+          "fpr95": 58.4,
+          "aupr": 91.61
+        },
+        "Average": {
+          "auroc": 85.75,
+          "fpr95": 61.1,
+          "aupr": 86.97
+        }
+      }
+    },
+    "latency_ms": {
+      "MSP": 5.03,
+      "MaxLogit": 0.42,
+      "Energy": 8.91,
+      "ReAct": 18.86,
+      "ASH-S": 93.3,
+      "KNN": 865.8,
+      "ViM": 23.52,
+      "CAR-PRF (Ours)": 52.95
+    },
+    "ablation": {
+      "Energy (Base)": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 78.33,
+            "fpr95": 80.88,
+            "aupr": 80.13
+          },
+          "SVHN": {
+            "auroc": 83.45,
+            "fpr95": 72.63,
+            "aupr": 85.44
+          },
+          "FashionMNIST": {
+            "auroc": 89.8,
+            "fpr95": 59.27,
+            "aupr": 91.68
+          },
+          "KMNIST": {
+            "auroc": 80.67,
+            "fpr95": 81.98,
+            "aupr": 84.48
+          }
+        },
+        "avg_auroc": 83.06,
+        "avg_fpr95": 73.69
+      },
+      "CARE only": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 76.37,
+            "fpr95": 81.8,
+            "aupr": 77.87
+          },
+          "SVHN": {
+            "auroc": 86.16,
+            "fpr95": 68.91,
+            "aupr": 88.25
+          },
+          "FashionMNIST": {
+            "auroc": 89.89,
+            "fpr95": 57.48,
+            "aupr": 91.35
+          },
+          "KMNIST": {
+            "auroc": 83.82,
+            "fpr95": 79.63,
+            "aupr": 87.35
+          }
+        },
+        "avg_auroc": 84.06,
+        "avg_fpr95": 71.95
+      },
+      "Energy + NPCS": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 78.26,
+            "fpr95": 80.43,
+            "aupr": 79.91
+          },
+          "SVHN": {
+            "auroc": 84.65,
+            "fpr95": 60.13,
+            "aupr": 85.62
+          },
+          "FashionMNIST": {
+            "auroc": 91.4,
+            "fpr95": 48.82,
+            "aupr": 92.71
+          },
+          "KMNIST": {
+            "auroc": 85.64,
+            "fpr95": 71.01,
+            "aupr": 88.45
+          }
+        },
+        "avg_auroc": 84.99,
+        "avg_fpr95": 65.1
+      },
+      "Energy + PSOR": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 77.2,
+            "fpr95": 82.06,
+            "aupr": 79.1
+          },
+          "SVHN": {
+            "auroc": 84.91,
+            "fpr95": 63.16,
+            "aupr": 86.34
+          },
+          "FashionMNIST": {
+            "auroc": 91.69,
+            "fpr95": 46.66,
+            "aupr": 93.04
+          },
+          "KMNIST": {
+            "auroc": 88.26,
+            "fpr95": 62.22,
+            "aupr": 90.48
+          }
+        },
+        "avg_auroc": 85.52,
+        "avg_fpr95": 63.52
+      },
+      "CARE + NPCS": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 77.19,
+            "fpr95": 80.81,
+            "aupr": 78.49
+          },
+          "SVHN": {
+            "auroc": 86.14,
+            "fpr95": 58.88,
+            "aupr": 87.42
+          },
+          "FashionMNIST": {
+            "auroc": 91.29,
+            "fpr95": 48.51,
+            "aupr": 92.43
+          },
+          "KMNIST": {
+            "auroc": 87.02,
+            "fpr95": 69.52,
+            "aupr": 89.78
+          }
+        },
+        "avg_auroc": 85.41,
+        "avg_fpr95": 64.43
+      },
+      "CARE + PSOR": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 74.92,
+            "fpr95": 82.83,
+            "aupr": 76.19
+          },
+          "SVHN": {
+            "auroc": 87.0,
+            "fpr95": 59.56,
+            "aupr": 88.48
+          },
+          "FashionMNIST": {
+            "auroc": 91.27,
+            "fpr95": 45.9,
+            "aupr": 92.2
+          },
+          "KMNIST": {
+            "auroc": 89.39,
+            "fpr95": 58.69,
+            "aupr": 91.39
+          }
+        },
+        "avg_auroc": 85.64,
+        "avg_fpr95": 61.74
+      },
+      "Full CAR-PRF": {
+        "per_ood": {
+          "CIFAR-10": {
+            "auroc": 75.86,
+            "fpr95": 82.17,
+            "aupr": 76.64
+          },
+          "SVHN": {
+            "auroc": 86.09,
+            "fpr95": 57.74,
+            "aupr": 87.14
+          },
+          "FashionMNIST": {
+            "auroc": 91.49,
+            "fpr95": 46.1,
+            "aupr": 92.49
+          },
+          "KMNIST": {
+            "auroc": 89.58,
+            "fpr95": 58.4,
+            "aupr": 91.61
+          }
+        },
+        "avg_auroc": 85.75,
+        "avg_fpr95": 61.1
+      }
+    },
+    "sensitivity": {
+      "clip_percentile": {
+        "80": {
+          "auroc": 85.41,
+          "fpr95": 61.58
+        },
+        "85": {
+          "auroc": 85.56,
+          "fpr95": 61.7
+        },
+        "90": {
+          "auroc": 85.76,
+          "fpr95": 61.15
+        },
+        "95": {
+          "auroc": 85.75,
+          "fpr95": 61.1
+        },
+        "98": {
+          "auroc": 85.65,
+          "fpr95": 61.28
+        },
+        "99": {
+          "auroc": 85.5,
+          "fpr95": 62.03
+        }
+      },
+      "subspace_ratio": {
+        "0.1": {
+          "auroc": 85.59,
+          "fpr95": 61.19
+        },
+        "0.2": {
+          "auroc": 85.72,
+          "fpr95": 61.37
+        },
+        "0.3": {
+          "auroc": 85.63,
+          "fpr95": 61.45
+        },
+        "0.4": {
+          "auroc": 85.77,
+          "fpr95": 60.95
+        },
+        "0.5": {
+          "auroc": 85.75,
+          "fpr95": 61.1
+        },
+        "0.6": {
+          "auroc": 85.64,
+          "fpr95": 61.48
+        },
+        "0.7": {
+          "auroc": 85.57,
+          "fpr95": 62.01
+        },
+        "0.8": {
+          "auroc": 85.5,
+          "fpr95": 62.51
+        }
+      },
+      "lambda_proto": {
+        "0.0": {
+          "auroc": 85.64,
+          "fpr95": 61.74
+        },
+        "0.25": {
+          "auroc": 85.81,
+          "fpr95": 60.98
+        },
+        "0.5": {
+          "auroc": 85.75,
+          "fpr95": 61.1
+        },
+        "0.75": {
+          "auroc": 85.66,
+          "fpr95": 60.9
+        },
+        "1.0": {
+          "auroc": 85.56,
+          "fpr95": 61.01
+        },
+        "1.5": {
+          "auroc": 85.39,
+          "fpr95": 61.63
+        }
+      },
+      "lambda_res": {
+        "0.0": {
+          "auroc": 85.41,
+          "fpr95": 64.43
+        },
+        "0.25": {
+          "auroc": 85.81,
+          "fpr95": 61.38
+        },
+        "0.5": {
+          "auroc": 85.75,
+          "fpr95": 61.1
+        },
+        "0.75": {
+          "auroc": 85.31,
+          "fpr95": 62.46
+        },
+        "1.0": {
+          "auroc": 84.58,
+          "fpr95": 64.71
+        },
+        "1.5": {
+          "auroc": 82.54,
+          "fpr95": 70.7
+        }
+      }
+    }
+  }
+}
