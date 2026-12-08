@@ -3,3 +3,8 @@ __pycache__
 code/checkpoints
 code/data
 
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
