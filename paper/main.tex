@@ -65,7 +65,7 @@
 % ====================================================================
 \section{引言}
 
-\IEEEPARstart{近}{年来}，以深度卷积神经网络和视觉变换器为代表的深度学习方法在图像分类、目标检测与语义分割等模式识别任务中得到了广泛应用~\cite{he2016deep}。不过，大多数监督分类模型都建立在封闭世界假设（Closed-World Assumption）之上，即假定测试样本与训练数据服从相同的独立同分布（i.i.d.）。当识别系统被部署到自动驾驶感知、医学影像辅助诊断、工业缺陷检测等实际开放场景时，这一假设往往不再成立：模型在推理阶段不可避免地会遇到来自未知类别或未知分布的分布外（Out-of-Distribution, OOD）样本~\cite{yang2024generalized, guo2023oodsurvey}。已有研究表明，现代深度神经网络在面对 OOD 输入时，常常无法反映自身的不确定性，反而通过 Softmax 输出接近 1.0 的后验概率，将其误判为某个已知的分布内（In-Distribution, ID）类别~\cite{hendrycks2017baseline, wei2022mitigating}。这种过度自信（Overconfidence）问题已成为制约深度模型安全部署的重要因素之一~\cite{zhu2023revisiting}。
+近年来，以深度卷积神经网络和视觉变换器为代表的深度学习方法在图像分类、目标检测与语义分割等模式识别任务中得到了广泛应用~\cite{he2016deep}。不过，大多数监督分类模型都建立在封闭世界假设（Closed-World Assumption）之上，即假定测试样本与训练数据服从相同的独立同分布（i.i.d.）。当识别系统被部署到自动驾驶感知、医学影像辅助诊断、工业缺陷检测等实际开放场景时，这一假设往往不再成立：模型在推理阶段不可避免地会遇到来自未知类别或未知分布的分布外（Out-of-Distribution, OOD）样本~\cite{yang2024generalized, guo2023oodsurvey}。已有研究表明，现代深度神经网络在面对 OOD 输入时，常常无法反映自身的不确定性，反而通过 Softmax 输出接近 1.0 的后验概率，将其误判为某个已知的分布内（In-Distribution, ID）类别~\cite{hendrycks2017baseline, wei2022mitigating}。这种过度自信（Overconfidence）问题已成为制约深度模型安全部署的重要因素之一~\cite{zhu2023revisiting}。
 
 针对上述问题，分布外检测（OOD Detection）旨在构造合适的判别打分函数，在不影响已知类别分类精度的前提下，将未知 OOD 样本与已知 ID 样本区分开来~\cite{yang2024generalized}。从实际部署需求出发，一个实用的 OOD 检测方法通常需要兼顾三个方面：首先应具备免重训练特性（Post-hoc），即直接作用于已训练好的标准分类模型，无需改动原有损失函数，也不依赖额外的外部异常数据集（Outlier Exposure），以避免重复训练开销及对 ID 分类精度的干扰~\cite{hendrycks2019deep, zhang2023openood}；其次需同时应对近分布外（Near-OOD）与远分布外（Far-OOD）两类偏移，既能识别与 ID 语义接近但类别不同的样本（如 CIFAR-10 与 CIFAR-100 互为 OOD），也能检出底层统计差异较大的远分布外样本（如街景数字 SVHN 或灰度字符图像）~\cite{zhang2023openood}；此外，后处理打分应当保持较低的计算和存储开销，且对超参数变化不敏感。
 
